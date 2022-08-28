@@ -1,5 +1,4 @@
-### Built-in prefixes
-Openbot originally has three prefixes "**!**", "**Uku **" and "**uku** "
+# Now your can set custom prefixes!
+On line 30 in main.py, set the custom prefix u want your bot to use
 
-### Using custom prefixes
-If u look at the first lines of scraperr after the import lines, u could see the declaration of command prefixes, feel free to add, delete and customise yours
+![image](https://user-images.githubusercontent.com/57602132/187067837-1f16b54a-174d-488c-bb6d-c99253d59a05.png)
